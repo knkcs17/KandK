@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>K and K Consultancy and Services — Your Trusted Digital Partner</title>
+    <meta
+      name="description"
+      content="MSME-registered digital services partner since 2012. Data & Business Support, Website & Content, English-Malayalam-Hindi Language Services, and Video, Audio & Social Media."
+    />
+    <meta property="og:title" content="K and K Consultancy and Services — Your Trusted Digital Partner" />
+    <meta
+      property="og:description"
+      content="Data, documents, websites, translations, video and social media — handled by one reliable team so you can focus on growing your business."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Devanagari:wght@400;500;600&family=Noto+Sans+Malayalam:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      window.addEventListener(
+        'error',
+        function (event) {
+          if (
+            event &&
+            typeof event.filename === 'string' &&
+            (event.filename.indexOf('chrome-extension://') === 0 ||
+              event.filename.indexOf('moz-extension://') === 0)
+          ) {
+            event.preventDefault();
+            event.stopImmediatePropagation();
+          }
+        },
+        true,
+      );
+      try {
+        if (window.localStorage.getItem('kk_theme_mode') === 'midnight') {
+          document.documentElement.setAttribute('data-theme', 'midnight');
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body class="bg-[var(--kk-bg)] text-[var(--kk-ink)] antialiased selection:bg-[var(--kk-accent-blue)]/20">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "DM Sans", "Noto Sans Malayalam", "Noto Sans Devanagari", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  /* Theme 1 (Default): Bright Sunlit Pearl + Royal Cobalt + Electric Teal + Warm Gold */
+  --kk-bg: #F7FAFE;
+  --kk-bg-alt: #FFFFFF;
+  --kk-bg-band: #EEF4FC;
+  --kk-bg-footer: #EFF5FD;
+  --kk-surface: #FFFFFF;
+  --kk-surface-muted: #F7FAFE;
+  --kk-surface-tab: #EEF4FC;
+  --kk-surface-hover: #E7F0FE;
+  --kk-surface-soft: #F4F8FF;
+  --kk-header-bg: rgba(255, 255, 255, 0.95);
+  --kk-dock-bg: rgba(255, 255, 255, 0.95);
+  --kk-dock-btn: #F4F8FE;
+  --kk-dock-btn-hover: #E7F0FE;
+
+  --kk-border: #DCE7F5;
+  --kk-border-soft: #EEF4FC;
+  --kk-border-input: #CBD8EA;
+
+  --kk-ink: #0B1F3A;
+  --kk-ink-strong: #1E3A5F;
+  --kk-ink-body: #334E68;
+  --kk-ink-muted: #4A627D;
+
+  --kk-cta-bg: #0D5BFF;
+  --kk-cta-hover: #0947CC;
+  --kk-cta-ink: #FFFFFF;
+
+  --kk-accent-blue: #0D5BFF;
+  --kk-accent-teal: #0891B2;
+  --kk-accent-gold: #D97706;
+  --kk-accent-gold-text: #B45309;
+  --kk-accent-purple: #7C3AED;
+  --kk-focus-ring: #0D5BFF;
+  --kk-danger: #DC2626;
+
+  --kk-hero-bg: radial-gradient(ellipse at 12% 10%, rgba(13, 91, 255, 0.08) 0%, rgba(247, 250, 254, 0) 52%),
+    radial-gradient(ellipse at 85% 18%, rgba(245, 158, 11, 0.08) 0%, rgba(247, 250, 254, 0) 48%);
+  --kk-hub-aura: radial-gradient(circle at 50% 46%, rgba(13, 91, 255, 0.08) 0%, rgba(8, 145, 178, 0.04) 38%, rgba(247, 250, 254, 0) 74%);
+  --kk-process-bg: linear-gradient(180deg, #EEF5FF 0%, #F7FAFE 100%);
+  --kk-highlight-card-bg: linear-gradient(145deg, #EEF5FF 0%, #FFFFFF 58%, #FFF8E7 100%);
+  --kk-card-shadow: 0 8px 30px -18px rgba(11, 31, 58, 0.12);
+  --kk-card-shadow-lg: 0 14px 40px -22px rgba(11, 31, 58, 0.16);
+  --kk-gradient-text: linear-gradient(115deg, #0D5BFF 0%, #0891B2 52%, #D97706 100%);
+}
+
+[data-theme="midnight"] {
+  /* Theme 2 (Original): Deep Midnight Navy + Electric Cyan + Metallic Gold */
+  --kk-bg: #030D1B;
+  --kk-bg-alt: #051428;
+  --kk-bg-band: #041122;
+  --kk-bg-footer: #020A15;
+  --kk-surface: #081C36;
+  --kk-surface-muted: #041122;
+  --kk-surface-tab: #041122;
+  --kk-surface-hover: #0F2A52;
+  --kk-surface-soft: #0A2242;
+  --kk-header-bg: rgba(3, 13, 27, 0.94);
+  --kk-dock-bg: rgba(4, 17, 34, 0.94);
+  --kk-dock-btn: #0A2242;
+  --kk-dock-btn-hover: #133563;
+
+  --kk-border: rgba(56, 189, 248, 0.22);
+  --kk-border-soft: rgba(56, 189, 248, 0.12);
+  --kk-border-input: rgba(56, 189, 248, 0.28);
+
+  --kk-ink: #F8FAFC;
+  --kk-ink-strong: #E2E8F0;
+  --kk-ink-body: #CBD5E1;
+  --kk-ink-muted: #94A3B8;
+
+  --kk-cta-bg: #E2B857;
+  --kk-cta-hover: #F3D36B;
+  --kk-cta-ink: #030D1B;
+
+  --kk-accent-blue: #00D4FF;
+  --kk-accent-teal: #38BDF8;
+  --kk-accent-gold: #E2B857;
+  --kk-accent-gold-text: #F3D36B;
+  --kk-accent-purple: #38BDF8;
+  --kk-focus-ring: #00D4FF;
+  --kk-danger: #FB7185;
+
+  --kk-hero-bg: radial-gradient(ellipse at 18% 12%, rgba(0, 212, 255, 0.12) 0%, rgba(3, 13, 27, 0) 52%),
+    radial-gradient(ellipse at 82% 20%, rgba(226, 184, 87, 0.10) 0%, rgba(3, 13, 27, 0) 48%);
+  --kk-hub-aura: radial-gradient(circle at 50% 46%, rgba(0, 212, 255, 0.16) 0%, rgba(8, 28, 54, 0.12) 42%, rgba(3, 13, 27, 0) 74%);
+  --kk-process-bg: linear-gradient(180deg, #041122 0%, #030D1B 100%);
+  --kk-highlight-card-bg: linear-gradient(145deg, #081C36 0%, #0A2548 60%, #122E52 100%);
+  --kk-card-shadow: 0 12px 36px -18px rgba(0, 0, 0, 0.55);
+  --kk-card-shadow-lg: 0 18px 46px -20px rgba(0, 0, 0, 0.65);
+  --kk-gradient-text: linear-gradient(118deg, #F3D36B 0%, #E2B857 52%, #00D4FF 100%);
+}
+
+@layer base {
+  html {
+    background-color: var(--kk-bg);
+    color: var(--kk-ink);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--kk-bg);
+    color: var(--kk-ink);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--kk-focus-ring);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.kk-catchy-gradient-text {
+  background: var(--kk-gradient-text);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
