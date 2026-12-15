@@ -173,25 +173,25 @@ export default function FaqAndContactSection({
       <section
         id="faq"
         aria-labelledby="faq-heading"
-        className="border-t border-[var(--kk-border)] bg-[var(--kk-bg-alt)] py-20 sm:py-24 transition-colors duration-300"
+        className="border-t border-[var(--kk-border)] bg-[var(--kk-bg-alt)] py-24 sm:py-32 transition-colors duration-300"
       >
-        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-4xl px-5 sm:px-8 lg:px-10">
           <div className="text-left sm:text-center">
-            <p className="text-xs font-semibold text-[var(--kk-accent-gold-text)] tracking-wide">
+            <p className="text-xs sm:text-sm font-semibold text-[var(--kk-accent-gold-text)] tracking-wide">
               Common Questions · Straightforward Answers
             </p>
             <h2
               id="faq-heading"
-              className="mt-2 font-display text-3xl sm:text-4xl font-extrabold tracking-tight text-[var(--kk-ink)]"
+              className="mt-3 font-display text-3xl sm:text-4xl font-extrabold tracking-tight text-[var(--kk-ink)]"
             >
               Frequently Asked Questions
             </h2>
-            <p className="mt-3 text-base text-[var(--kk-ink-body)] max-w-2xl sm:mx-auto leading-relaxed">
+            <p className="mt-4 text-base sm:text-[17px] text-[var(--kk-ink-body)] max-w-2xl sm:mx-auto leading-[1.75]">
               Quick answers on our four divisions, trilingual translation work, WordPress maintenance, turnaround times, and MSME registration.
             </p>
           </div>
 
-          <div className="mt-10 divide-y divide-[var(--kk-border)] rounded-2xl border border-[var(--kk-border)] bg-[var(--kk-surface-muted)]">
+          <div className="mt-12 sm:mt-14 divide-y divide-[var(--kk-border)] rounded-2xl border border-[var(--kk-border)] bg-[var(--kk-surface-muted)]">
             {FAQ_ITEMS.map((item) => {
               const isOpen = openFaqId === item.id;
               return (
@@ -202,13 +202,13 @@ export default function FaqAndContactSection({
                       aria-expanded={isOpen}
                       aria-controls={`${item.id}-panel`}
                       onClick={() => setOpenFaqId(isOpen ? null : item.id)}
-                      className="flex w-full items-center justify-between gap-4 px-5 sm:px-6 py-5 text-left hover:bg-[var(--kk-surface-hover)] transition-colors cursor-pointer"
+                      className="flex w-full items-center justify-between gap-6 px-6 sm:px-8 py-6 sm:py-7 text-left hover:bg-[var(--kk-surface-hover)] transition-colors cursor-pointer"
                     >
                       <div>
                         <span className="block text-xs font-semibold text-[var(--kk-accent-teal)]">
                           {item.topic}
                         </span>
-                        <span className="mt-1 block font-display text-base sm:text-lg font-bold text-[var(--kk-ink)]">
+                        <span className="mt-1.5 block font-display text-base sm:text-lg font-bold text-[var(--kk-ink)]">
                           {item.question}
                         </span>
                       </div>
@@ -224,7 +224,7 @@ export default function FaqAndContactSection({
                   {isOpen && (
                     <div
                       id={`${item.id}-panel`}
-                      className="px-5 sm:px-6 pb-5 pt-0 text-sm sm:text-[15px] leading-relaxed text-[var(--kk-ink-body)]"
+                      className="px-6 sm:px-8 pb-7 pt-0 text-sm sm:text-[15px] leading-[1.75] text-[var(--kk-ink-body)]"
                     >
                       {item.answer}
                     </div>
@@ -240,27 +240,27 @@ export default function FaqAndContactSection({
       <section
         id="contact"
         aria-labelledby="contact-heading"
-        className="border-t border-[var(--kk-border)] bg-[var(--kk-bg-band)] py-20 sm:py-24 transition-colors duration-300"
+        className="border-t border-[var(--kk-border)] bg-[var(--kk-bg-band)] py-24 sm:py-32 transition-colors duration-300"
       >
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-start">
             {/* Left column: Direct contact info */}
             <div className="lg:col-span-5">
-              <p className="text-xs font-semibold text-[var(--kk-accent-blue)] tracking-wide">
+              <p className="text-xs sm:text-sm font-semibold text-[var(--kk-accent-blue)] tracking-wide">
                 Free Project Quote · Same-Day Response
               </p>
               <h2
                 id="contact-heading"
-                className="mt-2 font-display text-3xl sm:text-4xl font-extrabold tracking-tight text-[var(--kk-ink)]"
+                className="mt-3 font-display text-3xl sm:text-4xl font-extrabold tracking-tight text-[var(--kk-ink)]"
               >
                 Tell Us What You Need Done
               </h2>
-              <p className="mt-3 text-base text-[var(--kk-ink-body)] leading-relaxed">
+              <p className="mt-4 text-base sm:text-[17px] text-[var(--kk-ink-body)] leading-[1.75]">
                 Share your requirement, files, or target deadline. We will reply with a clear quote and realistic delivery timeline — no jargon, no obligation.
               </p>
 
-              <div className="mt-8 space-y-4 rounded-2xl border border-[var(--kk-border)] bg-[var(--kk-surface)] p-6 shadow-[var(--kk-card-shadow)]">
-                <div className="flex items-start gap-3.5 pb-4 border-b border-[var(--kk-border-soft)]">
+              <div className="mt-10 space-y-6 rounded-2xl border border-[var(--kk-border)] bg-[var(--kk-surface)] p-7 sm:p-9 shadow-[var(--kk-card-shadow)]">
+                <div className="flex items-start gap-4 pb-6 border-b border-[var(--kk-border-soft)]">
                   <Phone
                     className="mt-0.5 h-5 w-5 shrink-0 text-[var(--kk-accent-blue)]"
                     aria-hidden="true"
@@ -271,7 +271,7 @@ export default function FaqAndContactSection({
                     </p>
                     <a
                       href={`tel:+${BRAND_CONTACT.phoneRaw}`}
-                      className="mt-0.5 block font-mono text-base font-semibold text-[var(--kk-ink)] hover:text-[var(--kk-accent-blue)] transition-colors tabular-nums"
+                      className="mt-1 block font-mono text-base font-semibold text-[var(--kk-ink)] hover:text-[var(--kk-accent-blue)] transition-colors tabular-nums"
                     >
                       {BRAND_CONTACT.phoneDisplay}
                     </a>
@@ -279,7 +279,7 @@ export default function FaqAndContactSection({
                       href={directWhatsAppUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="mt-1.5 inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--kk-accent-teal)] hover:opacity-80 transition-opacity"
+                      className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--kk-accent-teal)] hover:opacity-80 transition-opacity"
                     >
                       <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
                       <span>Message directly on WhatsApp</span>
@@ -287,7 +287,7 @@ export default function FaqAndContactSection({
                   </div>
                 </div>
 
-                <div className="flex items-start gap-3.5 pb-4 border-b border-[var(--kk-border-soft)]">
+                <div className="flex items-start gap-4 pb-6 border-b border-[var(--kk-border-soft)]">
                   <Mail
                     className="mt-0.5 h-5 w-5 shrink-0 text-[var(--kk-accent-blue)]"
                     aria-hidden="true"
@@ -296,27 +296,27 @@ export default function FaqAndContactSection({
                     <p className="text-xs font-medium text-[var(--kk-ink-muted)]">Direct Email</p>
                     <a
                       href={`mailto:${BRAND_CONTACT.email}`}
-                      className="mt-0.5 block text-sm sm:text-[15px] font-semibold text-[var(--kk-ink)] hover:text-[var(--kk-accent-blue)] transition-colors break-all"
+                      className="mt-1 block text-sm sm:text-[15px] font-semibold text-[var(--kk-ink)] hover:text-[var(--kk-accent-blue)] transition-colors break-all"
                     >
                       {BRAND_CONTACT.email}
                     </a>
                   </div>
                 </div>
 
-                <div className="flex items-start gap-3.5 pb-4 border-b border-[var(--kk-border-soft)]">
+                <div className="flex items-start gap-4 pb-6 border-b border-[var(--kk-border-soft)]">
                   <Clock
                     className="mt-0.5 h-5 w-5 shrink-0 text-[var(--kk-accent-teal)]"
                     aria-hidden="true"
                   />
                   <div>
                     <p className="text-xs font-medium text-[var(--kk-ink-muted)]">Working Hours</p>
-                    <p className="mt-0.5 text-sm font-semibold text-[var(--kk-ink)]">
+                    <p className="mt-1 text-sm font-semibold text-[var(--kk-ink)]">
                       {BRAND_CONTACT.hours}
                     </p>
                   </div>
                 </div>
 
-                <div className="flex items-start gap-3.5">
+                <div className="flex items-start gap-4">
                   <ShieldCheck
                     className="mt-0.5 h-5 w-5 shrink-0 text-[var(--kk-accent-gold)]"
                     aria-hidden="true"
@@ -325,7 +325,7 @@ export default function FaqAndContactSection({
                     <p className="text-xs font-medium text-[var(--kk-ink-muted)]">
                       Business Registration
                     </p>
-                    <p className="mt-0.5 text-sm font-semibold text-[var(--kk-ink)]">
+                    <p className="mt-1 text-sm font-semibold text-[var(--kk-ink)]">
                       {BRAND_CONTACT.registrationStatus} · Serving Clients Since{' '}
                       {BRAND_CONTACT.establishedYear}
                     </p>
@@ -336,7 +336,7 @@ export default function FaqAndContactSection({
 
             {/* Right column: Interactive Quote Form */}
             <div className="lg:col-span-7">
-              <div className="rounded-2xl border border-[var(--kk-border)] bg-[var(--kk-surface)] p-6 sm:p-8 shadow-[var(--kk-card-shadow-lg)]">
+              <div className="rounded-2xl border border-[var(--kk-border)] bg-[var(--kk-surface)] p-7 sm:p-10 shadow-[var(--kk-card-shadow-lg)]">
                 {submittedRecord ? (
                   <div data-testid="quote-confirmation" role="status" className="py-2">
                     <div className="flex items-center gap-3">
@@ -437,7 +437,7 @@ export default function FaqAndContactSection({
                     </div>
                   </div>
                 ) : (
-                  <form onSubmit={handleSubmit} noValidate className="space-y-5">
+                  <form onSubmit={handleSubmit} noValidate className="space-y-6">
                     {/* Invisible anti-spam honeypot field */}
                     <input
                       type="text"
@@ -450,11 +450,11 @@ export default function FaqAndContactSection({
                       className="hidden"
                     />
 
-                    <div className="border-b border-[var(--kk-border-soft)] pb-4">
-                      <h3 className="font-display text-xl font-bold text-[var(--kk-ink)]">
+                    <div className="border-b border-[var(--kk-border-soft)] pb-5">
+                      <h3 className="font-display text-xl sm:text-2xl font-bold text-[var(--kk-ink)]">
                         Request a Free Quote
                       </h3>
-                      <p className="mt-1 text-xs sm:text-sm text-[var(--kk-ink-muted)]">
+                      <p className="mt-1.5 text-xs sm:text-sm text-[var(--kk-ink-muted)]">
                         Fields marked with * are required. Inquiries go directly to{' '}
                         <span className="font-medium text-[var(--kk-ink)]">
                           {BRAND_CONTACT.email}
@@ -463,11 +463,11 @@ export default function FaqAndContactSection({
                       </p>
                     </div>
 
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-6">
                       <div>
                         <label
                           htmlFor="quote-name"
-                          className="block text-sm font-semibold text-[var(--kk-ink)] mb-1.5"
+                          className="block text-sm font-semibold text-[var(--kk-ink)] mb-2"
                         >
                           Full Name *
                         </label>
@@ -482,7 +482,7 @@ export default function FaqAndContactSection({
                           onChange={(e) => handleFieldChange('name', e.target.value)}
                           aria-invalid={Boolean(errors.name)}
                           aria-describedby={errors.name ? 'quote-name-error' : undefined}
-                          className={`w-full rounded-lg border bg-[var(--kk-surface-muted)] px-3.5 py-2.5 text-sm text-[var(--kk-ink)] placeholder-[var(--kk-ink-muted)] focus:bg-[var(--kk-surface)] focus:outline-none ${
+                          className={`w-full rounded-lg border bg-[var(--kk-surface-muted)] px-4 py-3 text-sm text-[var(--kk-ink)] placeholder-[var(--kk-ink-muted)] focus:bg-[var(--kk-surface)] focus:outline-none ${
                             errors.name
                               ? 'border-[var(--kk-danger)] focus:border-[var(--kk-danger)]'
                               : 'border-[var(--kk-border-input)] focus:border-[var(--kk-accent-blue)]'
@@ -502,7 +502,7 @@ export default function FaqAndContactSection({
                       <div>
                         <label
                           htmlFor="quote-email"
-                          className="block text-sm font-semibold text-[var(--kk-ink)] mb-1.5"
+                          className="block text-sm font-semibold text-[var(--kk-ink)] mb-2"
                         >
                           Email Address *
                         </label>
@@ -517,7 +517,7 @@ export default function FaqAndContactSection({
                           onChange={(e) => handleFieldChange('email', e.target.value)}
                           aria-invalid={Boolean(errors.email)}
                           aria-describedby={errors.email ? 'quote-email-error' : undefined}
-                          className={`w-full rounded-lg border bg-[var(--kk-surface-muted)] px-3.5 py-2.5 text-sm text-[var(--kk-ink)] placeholder-[var(--kk-ink-muted)] focus:bg-[var(--kk-surface)] focus:outline-none ${
+                          className={`w-full rounded-lg border bg-[var(--kk-surface-muted)] px-4 py-3 text-sm text-[var(--kk-ink)] placeholder-[var(--kk-ink-muted)] focus:bg-[var(--kk-surface)] focus:outline-none ${
                             errors.email
                               ? 'border-[var(--kk-danger)] focus:border-[var(--kk-danger)]'
                               : 'border-[var(--kk-border-input)] focus:border-[var(--kk-accent-blue)]'
@@ -535,11 +535,11 @@ export default function FaqAndContactSection({
                       </div>
                     </div>
 
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-6">
                       <div>
                         <label
                           htmlFor="quote-phone"
-                          className="block text-sm font-semibold text-[var(--kk-ink)] mb-1.5"
+                          className="block text-sm font-semibold text-[var(--kk-ink)] mb-2"
                         >
                           Phone / WhatsApp
                         </label>
@@ -553,7 +553,7 @@ export default function FaqAndContactSection({
                           onChange={(e) => handleFieldChange('phone', e.target.value)}
                           aria-invalid={Boolean(errors.phone)}
                           aria-describedby={errors.phone ? 'quote-phone-error' : undefined}
-                          className={`w-full rounded-lg border bg-[var(--kk-surface-muted)] px-3.5 py-2.5 text-sm text-[var(--kk-ink)] placeholder-[var(--kk-ink-muted)] focus:bg-[var(--kk-surface)] focus:outline-none ${
+                          className={`w-full rounded-lg border bg-[var(--kk-surface-muted)] px-4 py-3 text-sm text-[var(--kk-ink)] placeholder-[var(--kk-ink-muted)] focus:bg-[var(--kk-surface)] focus:outline-none ${
                             errors.phone
                               ? 'border-[var(--kk-danger)] focus:border-[var(--kk-danger)]'
                               : 'border-[var(--kk-border-input)] focus:border-[var(--kk-accent-blue)]'
@@ -573,7 +573,7 @@ export default function FaqAndContactSection({
                       <div>
                         <label
                           htmlFor="quote-service"
-                          className="block text-sm font-semibold text-[var(--kk-ink)] mb-1.5"
+                          className="block text-sm font-semibold text-[var(--kk-ink)] mb-2"
                         >
                           Service Required
                         </label>
@@ -584,7 +584,7 @@ export default function FaqAndContactSection({
                           onChange={(e) =>
                             handleFieldChange('service', e.target.value as QuoteServiceOption)
                           }
-                          className="w-full rounded-lg border border-[var(--kk-border-input)] bg-[var(--kk-surface-muted)] px-3.5 py-2.5 text-sm text-[var(--kk-ink)] focus:bg-[var(--kk-surface)] focus:border-[var(--kk-accent-blue)] focus:outline-none"
+                          className="w-full rounded-lg border border-[var(--kk-border-input)] bg-[var(--kk-surface-muted)] px-4 py-3 text-sm text-[var(--kk-ink)] focus:bg-[var(--kk-surface)] focus:border-[var(--kk-accent-blue)] focus:outline-none"
                         >
                           {QUOTE_SERVICE_OPTIONS.map((option) => (
                             <option
@@ -602,7 +602,7 @@ export default function FaqAndContactSection({
                     <div>
                       <label
                         htmlFor="quote-details"
-                        className="block text-sm font-semibold text-[var(--kk-ink)] mb-1.5"
+                        className="block text-sm font-semibold text-[var(--kk-ink)] mb-2"
                       >
                         Project Details *
                       </label>
@@ -616,7 +616,7 @@ export default function FaqAndContactSection({
                         onChange={(e) => handleFieldChange('details', e.target.value)}
                         aria-invalid={Boolean(errors.details)}
                         aria-describedby={errors.details ? 'quote-details-error' : undefined}
-                        className={`w-full rounded-lg border bg-[var(--kk-surface-muted)] px-3.5 py-2.5 text-sm text-[var(--kk-ink)] placeholder-[var(--kk-ink-muted)] focus:bg-[var(--kk-surface)] focus:outline-none ${
+                        className={`w-full rounded-lg border bg-[var(--kk-surface-muted)] px-4 py-3 text-sm leading-relaxed text-[var(--kk-ink)] placeholder-[var(--kk-ink-muted)] focus:bg-[var(--kk-surface)] focus:outline-none ${
                           errors.details
                             ? 'border-[var(--kk-danger)] focus:border-[var(--kk-danger)]'
                             : 'border-[var(--kk-border-input)] focus:border-[var(--kk-accent-blue)]'
@@ -634,20 +634,20 @@ export default function FaqAndContactSection({
                     </div>
 
                     {onOpenDrivePortal && (
-                      <div className="rounded-xl border border-[var(--kk-border)] bg-[var(--kk-surface-muted)] p-4">
-                        <div className="flex flex-wrap items-center justify-between gap-3">
+                      <div className="rounded-xl border border-[var(--kk-border)] bg-[var(--kk-surface-muted)] p-5">
+                        <div className="flex flex-wrap items-center justify-between gap-4">
                           <div className="min-w-0">
-                            <p className="text-xs font-semibold text-[var(--kk-ink)]">
+                            <p className="text-xs sm:text-sm font-semibold text-[var(--kk-ink)]">
                               Google Drive Project Files (Optional)
                             </p>
-                            <p className="mt-0.5 text-xs text-[var(--kk-ink-muted)]">
+                            <p className="mt-1 text-xs text-[var(--kk-ink-muted)]">
                               Attach documents, spreadsheets, or media directly from your Google Drive.
                             </p>
                           </div>
                           <button
                             type="button"
                             onClick={onOpenDrivePortal}
-                            className="inline-flex items-center gap-1.5 rounded-lg border border-[var(--kk-border)] bg-[var(--kk-surface)] px-3.5 py-2 text-xs font-semibold text-[var(--kk-ink)] hover:border-[var(--kk-accent-blue)] hover:text-[var(--kk-accent-blue)] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                            className="inline-flex items-center gap-2 rounded-lg border border-[var(--kk-border)] bg-[var(--kk-surface)] px-4 py-2.5 text-xs font-semibold text-[var(--kk-ink)] hover:border-[var(--kk-accent-blue)] hover:text-[var(--kk-accent-blue)] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
                           >
                             <HardDrive
                               className="h-3.5 w-3.5 text-[var(--kk-accent-blue)] shrink-0"
@@ -662,11 +662,11 @@ export default function FaqAndContactSection({
                         </div>
 
                         {attachedDriveFiles.length > 0 && (
-                          <div className="mt-3 flex flex-wrap gap-2 pt-3 border-t border-[var(--kk-border-soft)]">
+                          <div className="mt-4 flex flex-wrap gap-2.5 pt-3.5 border-t border-[var(--kk-border-soft)]">
                             {attachedDriveFiles.map((file) => (
                               <span
                                 key={file.id}
-                                className="inline-flex items-center gap-1.5 rounded-md border border-[var(--kk-border)] bg-[var(--kk-surface)] px-2.5 py-1 text-xs font-medium text-[var(--kk-ink)] max-w-full"
+                                className="inline-flex items-center gap-1.5 rounded-md border border-[var(--kk-border)] bg-[var(--kk-surface)] px-3 py-1.5 text-xs font-medium text-[var(--kk-ink)] max-w-full"
                               >
                                 <HardDrive
                                   className="h-3.5 w-3.5 text-[var(--kk-accent-blue)] shrink-0"

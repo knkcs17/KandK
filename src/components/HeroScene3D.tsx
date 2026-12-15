@@ -566,10 +566,10 @@ export default function HeroScene3D({
       onPointerMove={handlePointerMove}
       onPointerLeave={handlePointerLeave}
       style={{ backgroundImage: 'var(--kk-hub-aura)' }}
-      className="relative w-full h-[380px] sm:h-[440px] lg:h-[540px] overflow-hidden"
+      className="relative w-full h-[400px] sm:h-[460px] lg:h-[550px] overflow-hidden"
     >
       {/* Subtle non-intrusive interaction cue */}
-      <div className="pointer-events-none absolute top-2 right-2 z-10 hidden sm:flex items-center justify-end text-xs text-[var(--kk-ink-muted)]">
+      <div className="pointer-events-none absolute top-3 right-3 z-10 hidden sm:flex items-center justify-end text-xs text-[var(--kk-ink-muted)]">
         <span>Click any orbiting node to explore</span>
       </div>
 
@@ -650,9 +650,9 @@ export default function HeroScene3D({
       )}
 
       {/* Bottom compact interactive division dock (solid/rgba surface — no backdrop-filter over WebGL) */}
-      <div className="absolute bottom-2 left-2 right-2 z-10 flex flex-col gap-2">
+      <div className="absolute bottom-3 left-3 right-3 z-10 flex flex-col gap-2.5">
         {focusedDivision && (
-          <div className="mx-auto max-w-md rounded-lg border border-[var(--kk-border)] bg-[var(--kk-dock-bg)] px-3.5 py-2 text-center shadow-[var(--kk-card-shadow)]">
+          <div className="mx-auto max-w-md rounded-lg border border-[var(--kk-border)] bg-[var(--kk-dock-bg)] px-4 py-2 text-center shadow-[var(--kk-card-shadow)]">
             <p className="text-xs font-semibold text-[var(--kk-ink)]">
               {focusedDivision.title}
               <span className="text-[var(--kk-ink-muted)] font-normal">
@@ -665,7 +665,7 @@ export default function HeroScene3D({
         <div
           role="group"
           aria-label="Core service divisions"
-          className="grid grid-cols-2 sm:grid-cols-4 gap-1.5 rounded-xl border border-[var(--kk-border)] bg-[var(--kk-dock-bg)] p-1.5 shadow-[var(--kk-card-shadow)]"
+          className="grid grid-cols-2 sm:grid-cols-4 gap-2 rounded-xl border border-[var(--kk-border)] bg-[var(--kk-dock-bg)] p-2 shadow-[var(--kk-card-shadow)]"
         >
           {SERVICE_DIVISIONS.map((division) => {
             const isSelected = hoveredDivision === division.id || activeDivision === division.id;
@@ -678,7 +678,7 @@ export default function HeroScene3D({
                 onFocus={() => setHoveredDivision(division.id)}
                 onBlur={() => setHoveredDivision(null)}
                 onClick={() => onSelectDivision(division.id)}
-                className={`flex items-center justify-center gap-1.5 rounded-lg px-2.5 py-2 text-xs font-semibold whitespace-nowrap transition-colors duration-150 cursor-pointer ${
+                className={`flex items-center justify-center gap-1.5 rounded-lg px-3 py-2.5 text-xs font-semibold whitespace-nowrap transition-colors duration-150 cursor-pointer ${
                   isSelected
                     ? 'bg-[var(--kk-cta-bg)] text-[var(--kk-cta-ink)]'
                     : 'bg-[var(--kk-dock-btn)] text-[var(--kk-ink)] hover:bg-[var(--kk-dock-btn-hover)] hover:text-[var(--kk-accent-blue)]'

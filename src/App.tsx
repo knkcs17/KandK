@@ -25,6 +25,7 @@ import {
   type LegalPageId,
 } from './utils/siteContentData';
 import {
+  DEFAULT_THEME_MODE,
   THEME_STORAGE_KEY,
   parseThemeMode,
   toggleThemeMode,
@@ -33,11 +34,11 @@ import {
 
 export default function App() {
   const [themeMode, setThemeMode] = useState<ThemeMode>(() => {
-    if (typeof window === 'undefined') return 'pearl';
+    if (typeof window === 'undefined') return DEFAULT_THEME_MODE;
     try {
       return parseThemeMode(window.localStorage.getItem(THEME_STORAGE_KEY));
     } catch {
-      return 'pearl';
+      return DEFAULT_THEME_MODE;
     }
   });
   const [activePage, setActivePage] = useState<AppPageId>(() =>
@@ -242,10 +243,10 @@ export default function App() {
               ref={heroRef}
               aria-labelledby="hero-heading"
               style={{ backgroundImage: 'var(--kk-hero-bg)' }}
-              className="relative pt-10 pb-16 sm:pt-14 sm:pb-20 lg:pt-16 lg:pb-24"
+              className="relative pt-14 pb-20 sm:pt-20 sm:pb-28 lg:pt-24 lg:pb-32"
             >
-              <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-                <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+              <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
                   {/* Left Column */}
                   <motion.div
                     initial={{ opacity: 0, y: 14 }}
@@ -255,7 +256,7 @@ export default function App() {
                   >
                     <p className="text-xs sm:text-sm font-semibold text-[var(--kk-accent-gold)] tracking-wide">
                       MSME Registered{' '}
-                      <span aria-hidden="true" className="mx-1.5 text-[var(--kk-accent-teal)]">
+                      <span aria-hidden="true" className="mx-2 text-[var(--kk-accent-teal)]">
                         •
                       </span>{' '}
                       Serving Clients Since 2012
@@ -263,21 +264,21 @@ export default function App() {
 
                     <h1
                       id="hero-heading"
-                      className="mt-4 font-display text-[clamp(2.35rem,4.4vw,3.9rem)] font-extrabold leading-[1.08] tracking-tight text-[var(--kk-ink)]"
+                      className="mt-5 font-display text-[clamp(2.35rem,4.4vw,3.9rem)] font-extrabold leading-[1.1] tracking-tight text-[var(--kk-ink)]"
                     >
                       Your Trusted{' '}
                       <span className="kk-catchy-gradient-text">Digital Partner</span>
                     </h1>
 
-                    <p className="mt-5 text-base sm:text-lg leading-relaxed text-[var(--kk-ink-body)] max-w-xl">
+                    <p className="mt-6 text-base sm:text-lg leading-[1.75] text-[var(--kk-ink-body)] max-w-xl">
                       Data, documents, websites, translations, video and social media — handled by one reliable team so you can focus on growing your business.
                     </p>
 
-                    <div className="mt-8 flex flex-wrap items-center gap-3.5">
+                    <div className="mt-10 flex flex-wrap items-center gap-4">
                       <button
                         type="button"
                         onClick={handleJumpToQuote}
-                        className="inline-flex items-center justify-center gap-2 rounded-lg bg-[var(--kk-cta-bg)] px-6 py-3 text-sm sm:text-base font-semibold text-[var(--kk-cta-ink)] shadow-sm hover:bg-[var(--kk-cta-hover)] transition-colors duration-150 whitespace-nowrap cursor-pointer"
+                        className="inline-flex items-center justify-center gap-2 rounded-lg bg-[var(--kk-cta-bg)] px-7 py-3.5 text-sm sm:text-base font-semibold text-[var(--kk-cta-ink)] shadow-sm hover:bg-[var(--kk-cta-hover)] transition-colors duration-150 whitespace-nowrap cursor-pointer"
                       >
                         <span>Get a Free Quote</span>
                         <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -286,14 +287,14 @@ export default function App() {
                       <button
                         type="button"
                         onClick={handleExploreServices}
-                        className="inline-flex items-center justify-center gap-2 rounded-lg border border-[var(--kk-border-input)] bg-[var(--kk-surface)] px-6 py-3 text-sm sm:text-base font-semibold text-[var(--kk-ink)] hover:border-[var(--kk-accent-blue)] hover:text-[var(--kk-accent-blue)] transition-colors duration-150 whitespace-nowrap cursor-pointer"
+                        className="inline-flex items-center justify-center gap-2 rounded-lg border border-[var(--kk-border-input)] bg-[var(--kk-surface)] px-7 py-3.5 text-sm sm:text-base font-semibold text-[var(--kk-ink)] hover:border-[var(--kk-accent-blue)] hover:text-[var(--kk-accent-blue)] transition-colors duration-150 whitespace-nowrap cursor-pointer"
                       >
                         <span>Explore Services</span>
                         <ArrowDownRight className="h-4 w-4 text-[var(--kk-accent-teal)]" aria-hidden="true" />
                       </button>
                     </div>
 
-                    <p className="mt-7 text-xs sm:text-sm text-[var(--kk-ink-muted)]">
+                    <p className="mt-9 text-xs sm:text-sm leading-relaxed text-[var(--kk-ink-muted)]">
                       Data &amp; Business Support · Website &amp; Content · English, Malayalam &amp; Hindi · Video &amp; Social Media
                     </p>
                   </motion.div>
@@ -319,10 +320,10 @@ export default function App() {
                 {/* Live Stats Bar */}
                 <div
                   aria-label="Key company facts"
-                  className="mt-12 grid grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-[var(--kk-border)] rounded-2xl border border-[var(--kk-border)] bg-[var(--kk-surface)] shadow-[var(--kk-card-shadow)]"
+                  className="mt-16 sm:mt-20 grid grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-[var(--kk-border)] rounded-2xl border border-[var(--kk-border)] bg-[var(--kk-surface)] shadow-[var(--kk-card-shadow)]"
                 >
                   {HERO_STATS.map((stat, idx) => (
-                    <div key={stat.label} className="px-5 py-4 sm:py-5">
+                    <div key={stat.label} className="px-6 py-5 sm:px-8 sm:py-7">
                       <p
                         className={`font-display text-base sm:text-lg font-extrabold tabular-nums ${
                           idx % 2 === 0 ? 'text-[var(--kk-accent-blue)]' : 'text-[var(--kk-ink)]'
@@ -330,7 +331,7 @@ export default function App() {
                       >
                         {stat.label}
                       </p>
-                      <p className="mt-0.5 text-xs text-[var(--kk-ink-muted)]">{stat.detail}</p>
+                      <p className="mt-1.5 text-xs sm:text-sm text-[var(--kk-ink-muted)]">{stat.detail}</p>
                     </div>
                   ))}
                 </div>

@@ -51,7 +51,7 @@ export default function Navbar({
 
   return (
     <header className="sticky top-0 z-40 border-b border-[var(--kk-border)] bg-[var(--kk-header-bg)] transition-colors duration-200">
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 lg:gap-6 px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-6 lg:gap-8 px-5 sm:px-8 lg:px-10">
         {/* Zone 1: Brand lockup */}
         <button
           type="button"
@@ -73,7 +73,7 @@ export default function Navbar({
         {/* Zone 2: Clean single-line text navigation links */}
         <nav
           aria-label="Primary navigation"
-          className="hidden lg:flex items-center gap-4 xl:gap-6 text-sm font-medium text-[var(--kk-ink-body)]"
+          className="hidden lg:flex items-center gap-5 xl:gap-7 text-sm font-medium text-[var(--kk-ink-body)]"
         >
           {NAV_ITEMS.map((item) => {
             const isCurrent =
@@ -97,7 +97,7 @@ export default function Navbar({
         </nav>
 
         {/* Zone 3: Theme Toggle + Primary CTA + mobile toggle */}
-        <div className="flex items-center gap-2 shrink-0">
+        <div className="flex items-center gap-3 shrink-0">
           <button
             type="button"
             onClick={onToggleTheme}

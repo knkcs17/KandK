@@ -8,10 +8,11 @@ import {
   toggleThemeMode,
 } from './themeMode';
 
-test('parseThemeMode defaults to pearl and accepts midnight', () => {
+test('parseThemeMode defaults to midnight and accepts pearl', () => {
+  assert.equal(DEFAULT_THEME_MODE, 'midnight');
   assert.equal(parseThemeMode(undefined), DEFAULT_THEME_MODE);
-  assert.equal(parseThemeMode(null), 'pearl');
-  assert.equal(parseThemeMode('unknown'), 'pearl');
+  assert.equal(parseThemeMode(null), 'midnight');
+  assert.equal(parseThemeMode('unknown'), 'midnight');
   assert.equal(parseThemeMode('pearl'), 'pearl');
   assert.equal(parseThemeMode('midnight'), 'midnight');
 });

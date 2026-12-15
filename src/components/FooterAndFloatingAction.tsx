@@ -33,9 +33,9 @@ export default function FooterAndFloatingAction({
 
   return (
     <>
-      <footer className="border-t border-[var(--kk-border)] bg-[var(--kk-bg-footer)] pt-14 pb-10 text-[var(--kk-ink)] transition-colors duration-300">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-[var(--kk-border)]">
+      <footer className="border-t border-[var(--kk-border)] bg-[var(--kk-bg-footer)] pt-20 pb-14 text-[var(--kk-ink)] transition-colors duration-300">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-12 pb-12 border-b border-[var(--kk-border)]">
             {/* Brand column */}
             <div className="md:col-span-5">
               <div className="flex items-center gap-3">
@@ -84,7 +84,7 @@ export default function FooterAndFloatingAction({
             {/* Company / Quick Links */}
             <div className="md:col-span-3">
               <h3 className="font-display text-sm font-bold text-[var(--kk-ink)]">Company</h3>
-              <ul className="mt-3 space-y-2.5 text-sm text-[var(--kk-ink-body)]">
+              <ul className="mt-4 space-y-3 text-sm text-[var(--kk-ink-body)]">
                 <li>
                   <button
                     type="button"
@@ -165,7 +165,7 @@ export default function FooterAndFloatingAction({
               <h3 className="font-display text-sm font-bold text-[var(--kk-ink)]">
                 Core Service Divisions
               </h3>
-              <ul className="mt-3 space-y-2.5 text-sm text-[var(--kk-ink-body)]">
+              <ul className="mt-4 space-y-3 text-sm text-[var(--kk-ink-body)]">
                 {SERVICE_DIVISIONS.map((division) => (
                   <li key={division.id}>
                     <button
@@ -182,8 +182,8 @@ export default function FooterAndFloatingAction({
           </div>
 
           {/* Legal Navigation & Copyright */}
-          <div className="mt-7 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4 text-xs text-[var(--kk-ink-muted)]">
-            <nav aria-label="Legal" className="flex flex-wrap items-center gap-x-5 gap-y-2">
+          <div className="mt-9 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-5 text-xs text-[var(--kk-ink-muted)]">
+            <nav aria-label="Legal" className="flex flex-wrap items-center gap-x-6 gap-y-2.5">
               {LEGAL_PAGE_LIST.map((doc) => (
                 <button
                   key={doc.id}

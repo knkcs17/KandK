@@ -408,11 +408,11 @@ export default function ClientDrivePortal({
   return (
     <section
       aria-labelledby="drive-portal-heading"
-      className="bg-[var(--kk-bg)] py-12 sm:py-16 min-h-[78vh] transition-colors duration-300"
+      className="bg-[var(--kk-bg)] py-16 sm:py-24 min-h-[78vh] transition-colors duration-300"
     >
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
         {/* Top Breadcrumb Bar */}
-        <div className="mb-8 flex flex-wrap items-center justify-between gap-4 border-b border-[var(--kk-border)] pb-5">
+        <div className="mb-10 flex flex-wrap items-center justify-between gap-4 border-b border-[var(--kk-border)] pb-6">
           <nav aria-label="Breadcrumb" className="text-xs sm:text-sm text-[var(--kk-ink-muted)]">
             <button
               type="button"
@@ -430,7 +430,7 @@ export default function ClientDrivePortal({
           <button
             type="button"
             onClick={onBackHome}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-[var(--kk-border)] bg-[var(--kk-surface)] px-3.5 py-2 text-xs font-semibold text-[var(--kk-ink)] hover:border-[var(--kk-accent-blue)] hover:text-[var(--kk-accent-blue)] transition-colors cursor-pointer"
+            className="inline-flex items-center gap-1.5 rounded-lg border border-[var(--kk-border)] bg-[var(--kk-surface)] px-4 py-2 text-xs font-semibold text-[var(--kk-ink)] hover:border-[var(--kk-accent-blue)] hover:text-[var(--kk-accent-blue)] transition-colors cursor-pointer"
           >
             <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
             <span>Back to Home</span>
@@ -453,9 +453,9 @@ export default function ClientDrivePortal({
         {/* Signed-Out Connect Screen (Zero Fake/Seeded Data) */}
         {!isCheckingAuth && needsAuth && (
           <div className="mx-auto max-w-3xl">
-            <div className="rounded-2xl border border-[var(--kk-border)] bg-[var(--kk-surface)] p-7 sm:p-10 shadow-[var(--kk-card-shadow-lg)]">
-              <div className="flex items-center gap-3">
-                <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-[var(--kk-border)] bg-[var(--kk-surface-muted)]">
+            <div className="rounded-2xl border border-[var(--kk-border)] bg-[var(--kk-surface)] p-8 sm:p-12 shadow-[var(--kk-card-shadow-lg)]">
+              <div className="flex items-center gap-4">
+                <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-[var(--kk-border)] bg-[var(--kk-surface-muted)] shrink-0">
                   <HardDrive
                     className="h-6 w-6 text-[var(--kk-accent-blue)]"
                     aria-hidden="true"
@@ -467,47 +467,47 @@ export default function ClientDrivePortal({
                   </p>
                   <h1
                     id="drive-portal-heading"
-                    className="font-display text-2xl sm:text-3xl font-extrabold tracking-tight text-[var(--kk-ink)]"
+                    className="mt-1 font-display text-2xl sm:text-3xl font-extrabold tracking-tight text-[var(--kk-ink)]"
                   >
                     Connect Your Google Drive
                   </h1>
                 </div>
               </div>
 
-              <p className="mt-5 text-sm sm:text-base leading-relaxed text-[var(--kk-ink-body)]">
+              <p className="mt-6 text-sm sm:text-base leading-[1.75] text-[var(--kk-ink-body)]">
                 Sign in with your Google account to browse your live Google Drive files, upload
                 project briefs, spreadsheets, or media directly into folders, and attach Drive
                 links straight to your K and K Consultancy quote request.
               </p>
 
-              <ul className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-sm text-[var(--kk-ink-strong)]">
-                <li className="flex items-start gap-2.5 rounded-xl border border-[var(--kk-border-soft)] bg-[var(--kk-surface-muted)] p-3.5">
+              <ul className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5 text-sm text-[var(--kk-ink-strong)]">
+                <li className="flex items-start gap-3 rounded-xl border border-[var(--kk-border-soft)] bg-[var(--kk-surface-muted)] p-4 sm:p-5">
                   <Check
                     className="mt-0.5 h-4 w-4 shrink-0 text-[var(--kk-accent-blue)]"
                     aria-hidden="true"
                   />
-                  <span>Browse &amp; search your live Google Drive folders and files</span>
+                  <span className="leading-relaxed">Browse &amp; search your live Google Drive folders and files</span>
                 </li>
-                <li className="flex items-start gap-2.5 rounded-xl border border-[var(--kk-border-soft)] bg-[var(--kk-surface-muted)] p-3.5">
+                <li className="flex items-start gap-3 rounded-xl border border-[var(--kk-border-soft)] bg-[var(--kk-surface-muted)] p-4 sm:p-5">
                   <Check
                     className="mt-0.5 h-4 w-4 shrink-0 text-[var(--kk-accent-blue)]"
                     aria-hidden="true"
                   />
-                  <span>Upload documents, spreadsheets, or media straight to Drive</span>
+                  <span className="leading-relaxed">Upload documents, spreadsheets, or media straight to Drive</span>
                 </li>
-                <li className="flex items-start gap-2.5 rounded-xl border border-[var(--kk-border-soft)] bg-[var(--kk-surface-muted)] p-3.5">
+                <li className="flex items-start gap-3 rounded-xl border border-[var(--kk-border-soft)] bg-[var(--kk-surface-muted)] p-4 sm:p-5">
                   <Check
                     className="mt-0.5 h-4 w-4 shrink-0 text-[var(--kk-accent-blue)]"
                     aria-hidden="true"
                   />
-                  <span>Attach selected Drive file links directly into a Free Quote</span>
+                  <span className="leading-relaxed">Attach selected Drive file links directly into a Free Quote</span>
                 </li>
-                <li className="flex items-start gap-2.5 rounded-xl border border-[var(--kk-border-soft)] bg-[var(--kk-surface-muted)] p-3.5">
+                <li className="flex items-start gap-3 rounded-xl border border-[var(--kk-border-soft)] bg-[var(--kk-surface-muted)] p-4 sm:p-5">
                   <Check
                     className="mt-0.5 h-4 w-4 shrink-0 text-[var(--kk-accent-blue)]"
                     aria-hidden="true"
                   />
-                  <span>Rename or trash files safely with explicit confirmation dialogs</span>
+                  <span className="leading-relaxed">Rename or trash files safely with explicit confirmation dialogs</span>
                 </li>
               </ul>
 
@@ -524,7 +524,7 @@ export default function ClientDrivePortal({
                 </div>
               )}
 
-              <div className="mt-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-[var(--kk-border-soft)] pt-6">
+              <div className="mt-10 flex flex-col sm:flex-row sm:items-center justify-between gap-5 border-t border-[var(--kk-border-soft)] pt-7">
                 {/* Official-style Sign in with Google button */}
                 <button
                   type="button"
@@ -540,7 +540,7 @@ export default function ClientDrivePortal({
                   <span>{isSigningIn ? 'Connecting to Google...' : 'Sign in with Google'}</span>
                 </button>
 
-                <p className="inline-flex items-center gap-1.5 text-xs text-[var(--kk-ink-muted)]">
+                <p className="inline-flex items-center gap-2 text-xs leading-relaxed text-[var(--kk-ink-muted)]">
                   <ShieldCheck
                     className="h-4 w-4 shrink-0 text-[var(--kk-accent-teal)]"
                     aria-hidden="true"
@@ -556,9 +556,9 @@ export default function ClientDrivePortal({
 
         {/* Authenticated Google Drive Workspace */}
         {!isCheckingAuth && !needsAuth && token && (
-          <div className="space-y-6">
+          <div className="space-y-8">
             {/* Header & Connected Account Bar */}
-            <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 rounded-2xl border border-[var(--kk-border)] bg-[var(--kk-surface)] p-5 sm:p-6 shadow-[var(--kk-card-shadow)]">
+            <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-5 rounded-2xl border border-[var(--kk-border)] bg-[var(--kk-surface)] p-6 sm:p-8 shadow-[var(--kk-card-shadow)]">
               <div>
                 <p className="text-xs font-semibold text-[var(--kk-accent-teal)] tracking-wide">
                   Connected to Google Drive
@@ -708,8 +708,8 @@ export default function ClientDrivePortal({
             )}
 
             {/* Search, Filter & Folder Trail */}
-            <div className="rounded-2xl border border-[var(--kk-border)] bg-[var(--kk-surface)] p-5 shadow-[var(--kk-card-shadow)]">
-              <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-4 border-b border-[var(--kk-border-soft)]">
+            <div className="rounded-2xl border border-[var(--kk-border)] bg-[var(--kk-surface)] p-6 sm:p-8 shadow-[var(--kk-card-shadow)]">
+              <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-5 pb-5 border-b border-[var(--kk-border-soft)]">
                 <form onSubmit={handleSearchSubmit} className="flex items-center gap-2 flex-1 max-w-md">
                   <div className="relative flex-1">
                     <Search

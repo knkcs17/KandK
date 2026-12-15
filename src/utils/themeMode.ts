@@ -2,12 +2,12 @@ import type { ServiceDivisionId } from './servicesData';
 
 export type ThemeMode = 'pearl' | 'midnight';
 
-export const DEFAULT_THEME_MODE: ThemeMode = 'pearl';
-export const THEME_STORAGE_KEY = 'kk_theme_mode';
+export const DEFAULT_THEME_MODE: ThemeMode = 'midnight';
+export const THEME_STORAGE_KEY = 'kk_theme_mode_v2';
 
 export function parseThemeMode(raw: string | null | undefined): ThemeMode {
-  if (raw === 'midnight') return 'midnight';
-  return 'pearl';
+  if (raw === 'pearl') return 'pearl';
+  return 'midnight';
 }
 
 export function toggleThemeMode(current: ThemeMode): ThemeMode {
